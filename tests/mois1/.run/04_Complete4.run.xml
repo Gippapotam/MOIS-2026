@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="04_Complete4" type="CMakeRunConfiguration" factoryName="Application" PROGRAM_PARAMS="" PROJECT_NAME="MOIS_Lab1_CLion" TARGET_NAME="lab1" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="MOIS_Lab1_CLion" RUN_TARGET_NAME="lab1">
+    <option name="REDIRECT_INPUT" value="false" />
+    <option name="ELEVATE" value="false" />
+    <option name="USE_EXTERNAL_CONSOLE" value="false" />
+    <option name="EMULATE_TERMINAL" value="false" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests/test04_complete4" />
+    <option name="PASS_PARENT_ENVS_2" value="true" />
+    <method v="2">
+      <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+    </method>
+  </configuration>
+</component>

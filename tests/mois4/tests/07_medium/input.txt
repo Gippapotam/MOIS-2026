@@ -1,0 +1,17 @@
+10 16
+g i 17
+f j 20
+e h 13
+d g 18
+c f 15
+b e 11
+a c 12
+i j 9
+h i 8
+g h 7
+f g 6
+e f 5
+d e 4
+c d 3
+b c 2
+a b 1

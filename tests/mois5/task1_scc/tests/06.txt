@@ -1,0 +1,6 @@
+6 5
+a b
+b c
+c a
+d e
+e d

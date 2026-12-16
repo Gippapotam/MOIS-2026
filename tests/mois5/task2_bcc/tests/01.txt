@@ -1,0 +1,9 @@
+7 8
+a b
+a c
+b c
+c d
+c e
+e f
+e g
+f g

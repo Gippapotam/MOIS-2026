@@ -1,0 +1,74 @@
+
+Тест: Несвязный граф с изолированной вершиной
+Вершин: 9. Рёбер: 8.
+Начальная вершина: x1
+
+Матрица весов (INF означает отсутствие ребра):
+               1         2         3         4         5         6         7         8         9
+   1 |         0         3       INF         8       INF       INF       INF       INF       INF
+   2 |         3         0         4       INF       INF       INF       INF       INF       INF
+   3 |       INF         4         0         2       INF       INF       INF       INF       INF
+   4 |         8       INF         2         0         1       INF       INF       INF       INF
+   5 |       INF       INF       INF         1         0       INF       INF       INF       INF
+   6 |       INF       INF       INF       INF       INF         0         2         6       INF
+   7 |       INF       INF       INF       INF       INF         2         0         3       INF
+   8 |       INF       INF       INF       INF       INF         6         3         0       INF
+   9 |       INF       INF       INF       INF       INF       INF       INF       INF         0
+
+АЛГОРИТМ ДЕЙКСТРЫ
+Метки после обработки выбранной вершины:
+Step Vertex         1         2         3         4         5         6         7         8         9
+   1      1         0         3       INF         8       INF       INF       INF       INF       INF
+   2      2         0         3         7         8       INF       INF       INF       INF       INF
+   3      3         0         3         7         8       INF       INF       INF       INF       INF
+   4      4         0         3         7         8         9       INF       INF       INF       INF
+   5      5         0         3         7         8         9       INF       INF       INF       INF
+
+Кратчайшие пути от x1:
+x1 -> x1: расстояние = 0; путь: x1
+x1 -> x2: расстояние = 3; путь: x1 -> x2
+x1 -> x3: расстояние = 7; путь: x1 -> x2 -> x3
+x1 -> x4: расстояние = 8; путь: x1 -> x4
+x1 -> x5: расстояние = 9; путь: x1 -> x4 -> x5
+x1 -> x6: пути нет
+x1 -> x7: пути нет
+x1 -> x8: пути нет
+x1 -> x9: пути нет
+
+АЛГОРИТМ ФЛОЙДА-УОРШОЛЛА
+Матрица кратчайших расстояний:
+               1         2         3         4         5         6         7         8         9
+   1 |         0         3         7         8         9       INF       INF       INF       INF
+   2 |         3         0         4         6         7       INF       INF       INF       INF
+   3 |         7         4         0         2         3       INF       INF       INF       INF
+   4 |         8         6         2         0         1       INF       INF       INF       INF
+   5 |         9         7         3         1         0       INF       INF       INF       INF
+   6 |       INF       INF       INF       INF       INF         0         2         5       INF
+   7 |       INF       INF       INF       INF       INF         2         0         3       INF
+   8 |       INF       INF       INF       INF       INF         5         3         0       INF
+   9 |       INF       INF       INF       INF       INF       INF       INF       INF         0
+
+Кратчайшие пути от x1:
+x1 -> x1: расстояние = 0; путь: x1
+x1 -> x2: расстояние = 3; путь: x1 -> x2
+x1 -> x3: расстояние = 7; путь: x1 -> x2 -> x3
+x1 -> x4: расстояние = 8; путь: x1 -> x4
+x1 -> x5: расстояние = 9; путь: x1 -> x4 -> x5
+x1 -> x6: пути нет
+x1 -> x7: пути нет
+x1 -> x8: пути нет
+x1 -> x9: пути нет
+
+СРАВНЕНИЕ С ОЖИДАЕМЫМИ РАССТОЯНИЯМИ
+Вершина | Ожидалось | Дейкстра | Флойд-Уоршолл
+x1 | 0 | 0 | 0
+x2 | 3 | 3 | 3
+x3 | 7 | 7 | 7
+x4 | 8 | 8 | 8
+x5 | 9 | 9 | 9
+x6 | -1 | -1 | -1
+x7 | -1 | -1 | -1
+x8 | -1 | -1 | -1
+x9 | -1 | -1 | -1
+
+Тест пройден: оба результата совпадают с ожидаемым.

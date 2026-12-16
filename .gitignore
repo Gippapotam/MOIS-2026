@@ -30,3 +30,9 @@
 *.exe
 *.out
 *.app
+
+.idea/
+cmake-build-*/
+build-tests/
+build/
+.DS_Store

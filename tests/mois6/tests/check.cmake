@@ -1,0 +1,10 @@
+execute_process(COMMAND "${PROGRAM}" "${CASE_DIR}/input.txt" "${RESULT}"
+                RESULT_VARIABLE code)
+if(NOT code STREQUAL "0")
+    message(FATAL_ERROR "Ошибка запуска программы: ${code}")
+endif()
+file(READ "${RESULT}" actual)
+file(READ "${CASE_DIR}/expected.txt" expected)
+if(NOT actual STREQUAL expected)
+    message(FATAL_ERROR "Ответ отличается от эталона. Результат: ${RESULT}")
+endif()

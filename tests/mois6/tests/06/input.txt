@@ -1,0 +1,15 @@
+6
+a b
+a c
+b d
+b e
+c f
+c g
+
+6
+a x
+a y
+x u
+x v
+y w
+y z
