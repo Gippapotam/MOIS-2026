@@ -1,0 +1,4 @@
+/Users/ASUS/Downloads/mois8/cmake-build-debug/CMakeFiles/MOIS_Lab8_V5.dir
+/Users/ASUS/Downloads/mois8/cmake-build-debug/CMakeFiles/test.dir
+/Users/ASUS/Downloads/mois8/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/ASUS/Downloads/mois8/cmake-build-debug/CMakeFiles/rebuild_cache.dir
